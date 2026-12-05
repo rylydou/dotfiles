@@ -1,0 +1,4 @@
+# skills/ holds the global agent skills. It isn't copied to ~/skills:
+# ~/.agents/skills links straight to it instead (dot_agents/symlink_skills.tmpl).
+skills
+skills/**
